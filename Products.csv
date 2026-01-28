@@ -1,0 +1,577 @@
+Category,SKU,"Product
+Name",L (cm),B (cm),H (cm),Weight
+Baby Powder,BA-BP-RH-150,Raw Haldi Baby Powder,6.5,6.5,13,209.96
+Baby Powder,BA-BP-SC-150,Shwet Chandan Baby Powder,6.5,6.5,13,209.96
+Bath,BC-BU-MN-080,Moong Bath Ubtan - Single Pack,8.5,2,18.5,84.75
+Bath,BC-BU-MR-080,Masoor Bath Ubtan - Single Pack,8.5,2,18.5,84.75
+Bath,BC-BU-NC-080,Neem Bath Ubtan - Single Pack,8.5,2,18.5,84.75
+Bath,BC-BU-TB-080,Turmeric Bath Ubtan - Single Pack,8.5,2,18.5,84.75
+Cold Pressed Oil,BC-CP-AL-050,Almond Oil - 50 ml,3.2,3.2,9,55.5
+Cold Pressed Oil,BC-CP-AL-100,Almond Oil - 100 ml,14,3.5,3.5,110.2
+Cold Pressed Oil,BC-CP-AR-030,Argan Oil - 30 ml,3.5,3.5,10,81.4
+Cold Pressed Oil,BC-CP-CA-200,Castor Oil - 200 ml,14,4.5,4.5,217.92
+Cold Pressed Oil,BC-CP-CA-100,Castor Oil - 100ml,14,3.5,3.5,110
+Cold Pressed Oil,BC-CP-CA-050,Castor Oil - 50 ml,3.2,3.2,9,55
+Cold Pressed Oil,BC-CP-CO-200,Coconut Oil - 200 ml,14,4.5,4.5,207.92
+Cold Pressed Oil,BC-CP-GR-030,Grapeseed Oil - 30 ml (Vendor = SULA),3.5,3.5,10,79.4
+Cold Pressed Oil,BC-CP-JO-030,Jojoba Oil - 30 ml,3.5,3.5,10,79.4
+Cold Pressed Oil,BC-CP-JO-050,Jojoba Oil - 50 ml,3.2,3.2,9,55.5
+Cold Pressed Oil,BC-CP-NE-200,Neem Oil - 200 ml,14,4.5,4.5,199.92
+Cold Pressed Oil,BC-CP-SE-200,Sesame Oil - 200 ml,14,4.5,4.5,208.92
+Cold Pressed Oil,BC-CP-VC-100,Virgin Coconut Oil - 100 ml,14,3.5,3.5,114.2
+Cold Pressed Oil,BC-CP-VC-200,Virgin Coconut Oil - 200ml,14,4.5,4.5,207.92
+Cold Pressed Oil,BC-CP-WA-030,Walnut Oil - 30 ml,3.5,3.5,10,81.4
+Cold Pressed Oil,BC-CP-RH-030,Rosehip Oil - 30 ml,3.5,3.5,10,81.4
+Comb,AC-KNC-DT-00,Neem Comb - Dual Tooth,23,8,0.5,52.64
+Comb,RL-AC-KNC-DT-00,Neem Comb - Dual Tooth (Offline),23,8,0.5,52.64
+Comb,AC-KNC-NT-00,Neem Comb - Fine Tooth,23,8,0.5,45.05
+Comb,AC-KNC-WT-00,Neem Comb - Wide Tooth,23,8,0.5,53.55
+Comb,RL-AC-KNC-WT-00,Neem Comb - Wide Tooth - (Offline),23,8,0.5,53.55
+Comb,AC-KNC-FTSL-00,Neem Comb - Styling Large,23,8,0.5,54.1
+Comb,AC-KNC-FTSS-00,Neem Comb - Styling Small,23,8,0.5,44.75
+Comb,AC-KNC-WTSL-00,Neem Comb - Shampoo Large,23,8,0.5,53.66
+Comb,AC-KNC-WTSS-00,Neem Comb - Shampoo Small,23,8,0.5,48.7
+Comb,AC-KNC-WTB-00,Neem Comb - Bounce,23,8,0.5,46.62
+Comb,AC-KNC-FTP-00,Neem Comb - Pocket (Pack of 1),23,8,0.5,26.35
+Comb,AC-KNC-DNT-02,Neem Comb Combo Dual + Fine,23,8,0.5,81.09
+Comb,AC-KNC-DWT-02,Neem Comb Combo Dual + Wide,23,8,0.5,89.64
+Comb,AC-KNC-DNWT-03,Neem Comb Combo Dual + Wide + Fine,23,8,0.5,121.11
+Essential Oil,BC-EO-CI-015,Cinnamon Essential Oil - 15ml,3,3,8.5,55.06
+Essential Oil,BC-EO-EU-015,Eucalyptus Essential Oil - 15ml,3,3,8.5,53.17
+Essential Oil,BC-EO-LE-015,Lemongrass Essential Oil - 15ml,3,3,8.5,53.87
+Essential Oil,BC-EO-LV-015,Lavender Essential Oil - 15ml,3,3,8.5,53.41
+Essential Oil,BC-EO-PE-015,Peppermint Essential Oil - 15 ml,3,3,8.5,54.13
+Essential Oil,BC-EO-RM-015,Rosemary Essential Oil - 15 ml,8.5,3,3,55.12
+Essential Oil,BC-EO-RM-030,Rosemary Essential Oil - 30 ml,10,3.5,3.5,83.4
+Essential Oil,BC-EO-SO-015,Sweet Orange Essential Oil - 15 ml,8.5,3,3,52.24
+Essential Oil,BC-EO-TT-015,Tea Tree Essential Oil - 15ml,8.5,3,3,53.26
+Essential Oil,BC-EO-TU-015,Turmeric Essential Oil - 15ml,8.5,3,3,53.68
+Face Gel,FC-HG-PA-040,Pure Aloe Gel - 40g,16,7.5,7.5,43.75
+Face Gel,FC-HG-OK-040,Fresh Orange Kiwi vitamin C Gel - 40g,16,7.5,7.5,43.75
+Face Gel,FC-HG-OV-040,Fresh Olive Vit-E Night Gel - 40g,16,7.5,7.5,43.75
+Face Gel,FC-HG-BT-040,Fresh Beetroot Tomato Vit-A Gel - 40g,16,7.5,7.5,43.75
+Face Gel,FC-HG-RT-040,Fresh Rose Toning Gel - 40g,16,7.5,7.5,43.75
+Face Gel,FC-HG-NT-040,Fresh Neem TeaTree Anti-Acne Gel - 40g,16,7.5,7.5,43.75
+Face Gel,FC-HG-AC-040,Fresh Aloe Cucumber Cooling Gel - 40g,16,7.5,7.5,43.75
+Face Gel,FC-HG-PA-080,Pure Aloe Gel - 80g,16.5,8.6,8.6,83.75
+Face Gel,FC-HG-OK-080,Fresh Orange Kiwi vitamin C Gel- 80g,16.5,8.6,8.6,83.75
+Face Gel,FC-HG-OV-080,Fresh Olive Vit-E Night Gel - 80g,16.5,8.6,8.6,83.75
+Face Gel,FC-HG-BT-080,Fresh Beetroot Tomato Vit-A Gel - 80g,16.5,8.6,8.6,83.75
+Face Gel,FC-HG-RT-080,Fresh Rose Toning Gel - 80g,16.5,8.6,8.6,83.75
+Face Gel,FC-HG-NT-080,Fresh Neem TeaTree Anti-Acne Gel - 80g,16.5,8.6,8.6,83.75
+Active Gel,FC-AC-AC-050,Active Aloe Cactus Hydra Lift Gel,3,3,3,75
+Active Gel,FC-AC-OK-050,Active Orange Kiwi Vit-C Gel,3,3,3,75
+Active Gel,FC-AC-OV-050,Active Olive Night Vit-E Gel,3,3,3,75
+Active Gel,FC-AC-BT-050,Active Beetroot Tomato Vit-A Gel,3,3,3,75
+Active Gel,FC-AC-NT-050,Active Neem Tea Tree Gel,3,3,3,75
+Pure Oil,BC-PO-OL-200,Pure Olive oil - 200 ml,4.8,4.8,14.5,207.92
+Pure Oil,BC-PO-CO-200,Pure Coconut oil - 200 ml,4.8,4.8,14.5,207.92
+Pure Oil,BC-PO-AL-100,Pure Rogan Badam Almond oil - 100 ml,3.7,3.7,14.5,113.95
+Pure Oil,BC-PO-AL-50,Pure Rogan Badam Almond oil - 50 ml,,,14.5,57.61
+Pure Baby Oil,BA-PBO-OL-200,Pure Olive Baby Oil - 200 ml,4.8,4.8,14.5,208.12
+Pure Baby Oil,BA-PBO-OL-100,Pure Olive Baby Oil - 100 ml,3.7,3.7,14.5,106.67
+Pure Baby Oil,BA-PBO-VCO-200,Pure Virgin Coconut Baby Oil - 200 ml,4.8,4.8,14.5,205.41
+Pure Baby Oil,BA-PBO-VCO-100,Pure Virgin Coconut Baby Oil - 100 ml,3.7,3.7,14.5,106.72
+Pure Baby Oil,BA-PBO-AL-200,Pure Almond Baby Oil - 200 ml,4.8,4.8,14.5,208.21
+Pure Baby Oil,BA-PBO-AL-100,Pure Almond Baby Oil - 100 ml,3.7,3.7,14.5,106.74
+Face Malai,FC-HHDM-GAT-030,Green Apple (Hot Humid) 13-19 Yrs - Face Malai,3,3,11,50
+Face Malai,FC-HDDM-PT-030,Pomegranate Tulsi (Hot Dry) 13-19 Yrs - Face Malai,3,3,11,50
+Face Malai,FC-CWDM-BT-030,Blackseed Tulsi (Cold) 13-19 Yrs - Face Malai,3,3,11,50
+Face Malai,FC-HHDM-TV-030,Tomato Vetiver (Hot Humid) 20-35 Yrs - Face Malai,3,3,11,50
+Face Malai,FC-HHDM-TV-005,Tomato Vetiver 20-35 Yrs - Face Malai - 5g Sample,7.5,1.25,1.25,7
+Face Malai,FC-HDDM-TR-030,Tomato Rosehip (Hot Dry) 20-35 Yrs - Face Malai - 30g,3,3,11,50
+Face Malai,FC-HDDM-TR-050,Tomato Rosehip (Hot Dry) 20-35 Yrs  Face Malai - 50g,3,3,14.5,75
+Face Malai,FC-HDDM-TR-005,Tomato Rosehip (Hot Dry) - Face Malai - 5g Sample,7.5,1.25,1.25,7
+Face Malai,FC-CWDM-TP-030,Tomato Patchouli (Cold) 20-35 Yrs - Face Malai - 30g,3,3,11,50
+Face Malai,FC-CWDM-TP-005,Tomato Patchouli (Cold) - Face Malai - 5g Sample,7.5,1.25,1.25,7
+Face Malai,FC-HHDM-FC-030,Flax Carrot (Hot Humid) - 35+ Face Malai - 30g,3,3,11,50
+Face Malai,FC-HHDM-FC-050,Flax Carrot (Hot Humid) - 35+ Face Malai - 50g,3,3,14.5,75
+Face Malai,FC-HHDM-FC-005,Flax Carrot (Hot Humid) - 35+ Face Malai - 5g Sample,7.5,1.25,1.25,7
+Face Malai,FC-HDDM-FB-030,Flax Bakuchi (Hot Dry) - 35+ Face Malai- 30g,3,3,11,50
+Face Malai,FC-HDDM-FB-050,Flax Bakuchi (Hot Dry) - 35+ Face Malai - 50g,3,3,14.5,75
+Face Malai,FC-HDDM-FB-005,Flax Bakuchi (Hot Dry) - 35+ Face Malai - 5g Sample,7.5,1.25,1.25,7
+Face Malai,FC-CWDM-FW-030,Flax Walnut (Cold) 35+ - Face Malai - 30g,3,3,11,50
+Face Malai,FC-CWDM-FW-005,Flax Walnut (Cold) 35+ - Face Malai - 5g Sample,7.5,1.25,1.25,7
+Face Malai,FC-DM-AA-030,Clove Tea Tree - Face Malai - 30g,3,3,11,50
+Face Malai,FC-DM-NR-030,Cocoa Mogra Face Malai - 30g,3,3,11,50
+Face Malai,FC-DM-NR-050,Cocoa Mogra Face Malai - 50g,3,3,14.5,75
+Face Malai,FC-DM-DP-030,Honey Multinut - Face Malai - 30g,3,3,11,50
+Face Malai,FC-DM-PG-030,Turmeric Nutmeg Face Malai - 30g,3,3,11,50
+Face Malai,FC-DM-PG-050,Turmeric Nutmeg Face Malai - 50g,3,3,14.5,75
+Facial Oil,FC-ML-CMG-030,Clove Marigold Mukhalaya 30 ml,3.5,3.5,10,81.43
+Facial Oil,FC-ML-CMG-015,Clove Marigold Mukhalaya 15 ml,3,3,8.5,52.85
+Facial Oil,FC-ML-LMR-030,Lotus Marula Mukhalaya 30 ml,3.5,3.5,10,82.15
+Facial Oil,FC-ML-LMR-015,Lotus Marula Mukhalaya 15 ml,3,3,8.5,53.83
+Facial Oil,FC-ML-PMJ-030,Patchouli Manjistha Mukhalaya 30 ml,3.5,3.5,10,82.53
+Facial Oil,FC-ML-PMJ-015,Patchouli Manjistha Mukhalaya 15 ml,3,3,8.5,53.63
+Facial Oil,FC-ML-STR-030,Saffron Tuberose Mukhalaya 30 ml,3.5,3.5,10,82.32
+Facial Oil,FC-ML-STR-015,Saffron Tuberose Mukhalaya 15 ml,3,3,8.5,53.48
+Facial Oil,FC-ML-TRH-030,Turmeric Rosehip Mukhalaya 30 ml,3.5,3.5,10,81.41
+Facial Oil,FC-ML-TRH-015,Turmeric Rosehip Mukhalaya 15 ml,3,3,8.5,53.5
+Facial Oil,FC-ML-WAR-030,Walnut Anaar Mukhalaya 30 ml,3.5,3.5,10,80.46
+Facial Oil,FC-ML-WAR-015,Walnut Anaar Mukhalaya 15 ml,3,3,8.5,53.82
+Facial Oil,FC-CM-CKM-015,Kumkumadi Mukhalaya 15 ml,3,3,9,80
+Facial Oil,FC-CM-CEM-030,Eladi Mukhalaya 30 ml,3.5,3.5,9.5,80
+Facial Oil,FC-CM-CNM-030,Nalpamaradi Mukhalaya 30 ml,3.5,3.5,9.5,80
+Flora Jal,FC-FL-GU-100,Pure Gulab Jal - Single Pack,9.5,4,4,115.75
+Flora Jal,RL-FC-FL-GU-100,Pure Gulab Jal - Single Pack- (OFFLINE),9.5,4,4,115.75
+Flora Jal,RL-FC-FL-GU-180,Pure Gulab Jal 180ml OFFLINE,18.5,8.5,4.5,190
+Flora Jal,FC-FL-GU-190,Pure Gulab Jal - Single Pack - 190 ml,14,4.5,4.5,195
+Flora Jal,FC-FL-LA-100,Pure Lavender Jal - Single Pack,9.5,4,4,115.75
+Flora Jal,FC-FL-MO-100,Pure Mogra Jal - Single Pack,9.5,4,4,115.75
+Foot Salt,FT-FS-CL-050,Cedar Lift Foot Salt - Single Pack,10,2,14.5,58.99
+Foot Salt,FT-FS-CR-050,Cinnamon Respite Foot Salt - Single Pack,10,2,14.5,60.78
+Foot Salt,FT-FS-LU-050,Lavender Unwind Foot Salt - Single Pack,10,2,14.5,61.25
+Foot Ubtan,FT-PFU-3P-040,3P-AHA Foot Ubtan,16,7.5,7.5,43.75
+Foot Ubtan,FT-PFU-BC-040,Banana Clove Foot Ubtan,16,7.5,7.5,43.75
+Foot Ubtan,FT-PFU-GK-040,Ginger Khus Foot Ubtan,16,7.5,7.5,43.75
+Foot Ubtan,FT-PFU-TO-040,Tamarind Oats Foot Ubtan,16,7.5,7.5,43.75
+Hair Balm,HR-HB-AG-025,Argan Grapeseed Hair Balm,5.5,1.5,1.5,37.5
+Hair Balm,HR-HB-AM-025,Almond Marula Hair Balm,5.5,1.5,1.5,37.5
+Hair Balm,HR-HB-HB-025,Hibiscus Blackseed Hair Balm,5.5,1.5,1.5,37.5
+Hand Malai,BC-HM-LMG-030,Lemon Moringa Hand Malai,3,3,11,32.02
+Hand Malai,BC-HM-PWR-030,Pumpkin Walnut Hand Malai,3,3,11,32.02
+Hand Malai,BC-HM-BVE-030,Berry Vanilla Hand Malai,3,3,11,32.02
+Hand Malai,BC-HM-MCY-030,Mango Cinnamon Hand Malai,3,3,11,32.02
+Hand Malai,BC-HM-TRL-030,Tucuma Rose Hand Malai,3,3,11,32.02
+Hand Malai,BC-HM-4BM-030,4 Butter Hand Malai,3,3,11,32.02
+Hand Malai,BC-HM-CBB-030,Chia Banana Hand Malai,3,3,11,32.02
+Henna,HR-HE-RA-250,Henna Paste - Pack of 1,20,6,8,226
+Henna,HR-HE-RT-060,Henna Touch up - 60 gm,20,6,8,63.75
+Post-Henna Oil,HR-PHO-SB-050,Post-Henna Stain Boost Oil ,20,6,8,60
+Indigo Powder,HR-HIP-IP-85,HUFA Pigment Indigo Powder - 85g,20,6,8,90
+Indigo Powder,FK-HR-HIP-IP-125,HUFA Pigment Indigo Powder - 125g,30,7,9,130
+Indigo Powder,HR-HIP-IP-170,HUFA Pigment Indigo Powder - 170g,32,8,8,175
+Indigo Powder,HR-HIP-IP-500,HUFA Pigment Indigo Powder - 500g,35,9,9,510
+Lepa,FC-KL-AC-040,Aloe Cucumber Lepa,16,7.5,7.5,43.75
+Lepa,FC-KL-BM-040,Banana Mulethi Lepa,16,7.5,7.5,43.75
+Lepa,FC-KL-CN-040,Chandan Nagakesar Lepa,16,7.5,7.5,43.75
+Lepa,FC-KL-FM-040,Flaxseed Manjistha Lepa,16,7.5,7.5,43.75
+Lepa,FC-KL-GK-040,Gulab Khus Lepa,16,7.5,7.5,43.75
+Lepa,FC-KL-KA-040,Kaolin Aparajita Lepa,16,7.5,7.5,43.75
+Lepa,FC-KL-NA-040,Neem Ajwain Lepa,16,7.5,7.5,43.75
+Lepa,FC-KL-OK-040,Orange Kalonji Lepa,16,7.5,7.5,43.75
+Lepa,FC-KL-PBC-040,Pumpkin BlackClay,16,7.5,7.5,43.75
+Lepa,FC-KL-TK-040,Tamarind Kasturi Lepa,16,7.5,7.5,43.75
+Lip Butter,LP-LB-BC-010,Beetroot Crush Lip Butter,5.5,1.5,1.5,21.7
+Lip Butter,LP-LB-BG-010,Men's Black Grape Lip Butter,5.5,1.5,1.5,21.5
+Lip Butter,LP-LB-KH-010,Kokum Honey Lip Butter,5.5,1.5,1.5,21.5
+Lip Butter,LP-LB-LL-010,Lemon Lavender Lip Butter,5.5,1.5,1.5,21.7
+Lip Butter,LP-LB-MR-010,Mint Rosehip Lip Butter,5.5,1.5,1.5,21.5
+Lip Butter,LP-LB-OM-010,Orange Marigold Lip Butter,5.5,1.5,1.5,21.5
+Lip Butter,LP-LB-PR-010,Pomegranate Rose Lip Butter,5.5,1.5,1.5,21.5
+Lip Mura,LP-LM-BR-020,Beetroot Rose Lip Mura - Regular (20 gm),5.5,1.5,1.5,34.5
+Lip Mura,LP-LM-BR-012,Beetroot Rose Lip Mura - Beginner (12 gm),5.5,1.5,1.5,23.5
+Lip Mura,LP-LM-CC-020,Coco Cinnamon Lip Mura - Regular (20 gm),5.5,1.5,1.5,34.5
+Lip Mura,LP-LM-CC-012,Coco Cinnamon Lip Mura - Beginner (12 gm),5.5,1.5,1.5,23.5
+Lip Mura,LP-LM-SC-020,Strawberry Crush Lip Mura - Regular (20 gm),5.5,1.5,1.5,34.5
+Lip Mura,LP-LM-SC-012,Strawberry Crush Lip Mura - Beginner (12 gm),5.5,1.5,1.5,23.5
+Lip Mura,LP-LM-ZO-020,Zesty Orange Lip Mura - Regular (20 gm),5.5,1.5,1.5,34.5
+Lip Mura,LP-LM-ZO-012,Zesty Orange Lip Mura - Beginner (12 gm),5.5,1.5,1.5,23.5
+Loofah,AC-SDL-LO-00,Loofah - Single Pack,12,7,2,13.44
+Maahu,BC-MA-FA-100,Flaxseed Anaar Maahu - 100 ml,9.5,4,4,103
+Maahu,BC-MA-GM-100,Ginger Maricha Maahu - 100 ml,9.5,4,4,103
+Maahu,BC-MA-GM-200,Ginger Maricha Maahu - 200 ml,12,5.5,5.5,199.92
+Maahu,BC-MA-MC-100,Moringa Coconut Maahu - 100 ml,9.5,4,4,103
+Maahu,BC-MA-TA-100,Tulsi Ashwagandha Maahu - 100 ml,9.5,4,4,103
+Maahu,BC-MA-TA-200,Tulsi Ashwagandha Maahu - 200 ml,12,5.5,5.5,199.92
+Maahu,BC-MA-TM-100,Turmeric Manjistha Maahu - 100 ml,9.5,4,4,103
+Maahu,BC-MA-TM-200,Turmeric Manjistha Maahu - 200 ml,12,5.5,5.5,199.92
+Makeup Melt,FC-MM-GK-25,Geranium Kiss Makeup Melt,5.5,1.5,1.5,37.5
+Makeup Melt,FC-MM-LS-25,Lemon Squeeze Makeup Melt,5.5,1.5,1.5,37.5
+Malai,BC-SM-MNS-025,Multi-Nut Shea Omega-3 Malai - 25 ml,,,,27
+Malai,BC-SM-MNS-020,Multi-Nut Shea Omega 3 Malai - Brand starter 20ml,,,,22
+Malai,BC-SM-MNS-120,Multi-Nut Shea Omega-3 Malai - 120 ML,7.5,7.5,4.5,134.8
+Malai,BC-SM-MNS-200,Multi-Nut Shea Omega-3 Malai - 200 ML,6.5,6.5,7,207.6
+Malai,BC-SM-SCS-120,Stone Crushed Sunflower Malai - 120 ML,7.5,7.5,4.5,134.8
+Malai,BC-SM-SCS-200,Stone Crushed Sunflower Malai - 200 ML,6.5,6.5,7,207.6
+Malai,BC-SM-RFR-120,Fig Rose Skin Malai - 120 ML,7.5,7.5,4.5,134.8
+Malai,BC-SM-RFR-200,Fig Rose Skin Malai - 200 ML,6.5,6.5,7,207.6
+Malai,BC-SM-CID-120,Double Cocoa Skin Malai - 120 ML,7.5,7.5,4.5,134.8
+Malai,BC-SM-CID-200,Double Cocoa Skin Malai - 200 ML,6.5,6.5,7,207.6
+Malai Lotion,BC-BL-MNS-250,Multi-Nut Malai Lotion - 250 ml,18,6.5,6.5,280
+Malai Lotion,RL-BC-BL-MNS-200,Multi-Nut Malai Lotion - 200 ml - Offline SKU,18,6.5,6.5,220
+Malai Lotion,RL-BC-BL-MNS-010,Multi-Nut Malai Lotion - 10 ml sample- Offline SKU,8,2.5,2.5,12
+Malai Lotion,BC-BL-MNS-020,Multi-Nut Malai Lotion - 20g Sample,18,6.5,6.5,25
+Malai Lotion,BC-BL-AS-250,Aloe Saunf Malai Lotion - 250 ml,18,6.5,6.5,280
+Malai Lotion,BC-BL-RFR-250,Fig Rose Malai Lotion - 250 ml,18,6.5,6.5,280
+Malai Lotion,RL-BC-BL-RFR-200,Fig Rose Malai Lotion - 200 ml - Offline SKU,18,6.5,6.5,220
+Malai Lotion,RL-BC-BL-RFR-010,Fig Rose Malai Lotion - 10 ml sample - Offline SKU,8,2.5,2.5,12
+Malai Lotion,BC-BL-CID-250,Double Cocoa Malai Lotion - 250 ml,18,6.5,6.5,280
+Baby Malai Lotion,BA-BML-AD-200,Almond & Dates Baby Malai Lotion - 200 ml,18,6.5,6.5,220
+Baby Malai Lotion,BA-BML-TC-200,Tender Coconut Baby Malai Lotion - 200 ml,18,6.5,6.5,220
+Diaper Rash Cream,BA-DRC-PC-075,Prebiotic Anti-Rash Cream ,,,,80
+Baby Body Malai,BA-BM-AD-120,Almond & Dates Baby Malai - 120 ml,14,3.5,3.5,125
+Baby Body Malai,BA-BM-TC-120,Tender Coconut Baby Malai - 120 ml,14,3.5,3.5,125
+Baby Face Malai,BA-FM-MNO-075,Multi-Nut Baby Face Malai,,,,80
+Methi Jal,HR-MJ-CH-200,Chamomile Methi Jal,4.5,4.5,14,232.4
+Methi Jal,HR-MJ-GT-200,Green Tea Methi Jal,4.5,4.5,14,232.4
+Methi Jal,HR-MJ-RM-200,Rosemary Methi Jal,4.5,4.5,14,232.4
+Methi Jal,HR-MJ-RO-200,Rose Methi Jal,4.5,4.5,14,232.4
+Nourishing Jal,HR-NJ-RJ-200,Rosemary Jal,4.5,4.5,14,210
+Nourishing Jal,HR-NJ-HJ-200,Hibiscus Jal,4.5,4.5,14,210
+Nourishing Jal,HR-NJ-MJ-200,Methi Jal,4.5,4.5,14,210
+Monsoon Hair Oil,HR-MHO-NB-100,Neem Bhringraj Monsoon Hair Oil - 100 ml,14,3.5,3.5,114.24
+Monsoon Hair Oil,HR-MHO-SM-100,Soybean Methi Monsoon Hair Oil - 100 ml,14,3.5,3.5,114.33
+Monsoon Hair Oil,HR-MHO-TL-100,Tri-Leaf Monsoon Hair Oil - 100 ml,14,3.5,3.5,112.1
+Multani,FC-MU-CC-040,Cucumber Crush Multani - Single Pack,16,7.5,7.5,43.75
+Multani,FC-MU-RB-040,Rose Blush Multani - Single Pack,16,7.5,7.5,43.75
+Mura,FC-EM-CN-025,Cinnamon Nashpati Mura - Single Pack,10,6,6,28.4
+Mura,FC-EM-FG-025,Five Gram Mura - Single Pack,10,6,6,28.4
+Mura,FC-EM-HS-025,Honey Sunflower Mura - Single Pack,10,6,6,28.4
+Mura,FC-EM-NML-025,Neem Marigold Mura - Single Pack,10,6,6,28.4
+Mura,FC-EM-PC-025,Pumpkin Clay Mura - Single Pack,10,6,6,28.4
+Mura,FC-EM-UJ-025,Urad Jojoba Mura - Single Pack,10,6,6,28.4
+Navdha Shampoo,HR-SH-AP-250,Aloe Peanut Shampoo - 250g,18,6.6,6.5,280
+Navdha Shampoo,HR-SH-CB-250,Castor Blackseed Shampoo - 250g,18,6.6,6.5,280
+Navdha Shampoo,HR-SH-CC-250,Curry Cider Shampoo - 250g,18,6.6,6.5,280
+Navdha Shampoo,HR-SH-HB-250,Five Oil Hibiscus Shampoo - 250g,18,6.6,6.5,280
+Navdha Shampoo,HR-SH-HB-650,Five Oil Hibiscus Shampoo - 650g,,,,560
+Navdha Shampoo,FK-SH-HB-300,Five Oil Hibiscus Shampoo - 300g (Flipkart),14,5.5,5.5,310
+Navdha Shampoo,HR-SH-MG-250,Mandarin Green Tea Shampoo - 250g,18,6.6,6.5,280
+Navdha Shampoo,HR-SH-NB-250,Neem Bhringraj Shampoo - 250g,18,6.6,6.5,280
+Navdha Shampoo,HR-SH-SM-250,Soy Methi Shampoo - 250g,18,6.6,6.5,280
+Navdha Shampoo,HR-SH-TR-250,Tri-Leaf Rosemary Shampoo - 250g,18,6.6,6.5,280
+Navdha Shampoo,HR-SH-TR-650,Trileaf Rosemary Shampoo - 650g,,,,660
+Navdha Shampoo,FK-SH-TR-300,Tri-Leaf Rosemary Shampoo - 300g (Flipkart),14,5.5,5.5,310
+Navdha Shampoo,RL-HR-SH-TR-250,Tri-Leaf Rosemary Shampoo - 250g (Offline),18,6.6,6.5,255
+Navdha Shampoo,RL-HR-SH-TR-015,Tri-Leaf Rosemary Shampoo - Sample 15g,7.5,1,1,17
+Navdha Shampoo,RL-HR-SH-AV-006,Aloe vera 3 in 1 shampoo sachet 6ml - Offline SKU,1,1,1,7
+Nutri Conditioner,HR-CN-AP-150,Aloe Peanut Conditioner - 150g,4.5,4.5,17,175
+Nutri Conditioner,HR-CN-CB-150,Castor Blackseed Conditioner - 150g,4.5,4.5,17,175
+Nutri Conditioner,HR-CN-CC-150,Curry Cider Conditioner - 150g,4.5,4.5,17,175
+Nutri Conditioner,HR-CN-HB-150,Five Oil Hibiscus Conditioner - 150g,4.5,4.5,17,175
+Nutri Conditioner,HR-CN-TR-150,Tri-Leaf Rosemary Conditioner - 150g,4.5,4.5,17,175
+Nutrimask,HR-NM-CM-040,Curry Mustard NutriMask - Single Pack,16,7.5,7.5,43.75
+Nutrimask,HR-NM-SM-040,Shea Mustard NutriMask - Single Pack,16,7.5,7.5,43.75
+Nutrimask,HR-NM-CS-040,Curry Sesame NutriMask - Single Pack,16,7.5,7.5,43.75
+Nutrimask,HR-NM-HB-040,Five Oil Hibiscus NutriMask - Single Pack,16,7.5,7.5,43.75
+Nutrimask,HR-NM-MR-040,Men's 8 Herbs NutriMask - Single Pack,16,7.5,7.5,43.75
+Nutrimask,HR-NM-NB-040,Neem & Bhringraj NutriMask - Single Pack,16,7.5,7.5,43.75
+Nutrimask,HR-NM-TL-040,Crushed Tri-Leaf NutriMask - Single Pack,16,7.5,7.5,43.75
+Pumice Rub,AC-PFR-PS-00,Pumice Rub - Single Pack,,,,80
+Pure Netraa,EC-UE-PN-009,Netraa - Under Eye Roll On Serum,15,3.5,2,42.07
+Pure Netraa,EC-UE-FNC-020,Netraa Cream - UnderEye Vit-E Cream,15,3.5,2,35.2
+Soap,BC-CPS-DC-125,Charcoal Soap - Single Pack,7,7,2.5,131.2
+Soap,BC-CPS-EO-125,Orange Soap - Single Pack,7,7,2.5,131.2
+Soap,BC-CPS-MR-125,Milk Rosehip Soap - Single Pack,7,7,2.5,131.2
+Soap,BC-CPS-NB-125,Neem Basil Soap - Single Pack,7,7,2.5,131.2
+Soap,BC-CPS-SS-125,Sandalwood Soap - Single Pack,7,7,2.5,131.2
+Soap,BC-CPS-TO-125,Turmeric Oats Soap - Single Pack,7,7,2.5,131.2
+Soap,BC-CPS-WA-125,Apricot Soap - Single Pack,7,7,2.5,131.2
+Soap,BC-CPS-NLTB-125,Tomato Basil Soap 125 g - Single Pack,7,7,2.5,135
+Soap,BC-CPS-NLTB-020,Tomato Basil Soap - 20g Sample,5,5,1,30
+Soap,BC-CPS-NLHL-125,Himalayan Lavender Soap 125 g- Single Pack,7,7,2.5,135
+Soap,BC-CPS-NLHL-020,Himalayan Lavender Soap - 20g Sample,5,5,1,30
+Soap,BC-CPS-NLHL-075,Himalayan Lavender 75 g - Single Pack,6.5,6.5,2,65
+Summer Hair Oil,HR-SHO-CS-100,Curry Sesame Summer Hair Oil - 100 ml,14,3.5,3.5,113.23
+Summer Hair Oil,HR-SHO-CS-200,Curry Sesame Summer Hair Oil - 200 ml,14,4.5,4.5,203.12
+Summer Hair Oil,HR-SHO-HA-100,Hibiscus Amla Summer Hair Oil - 100 ml,14,3.5,3.5,112.7
+Summer Hair Oil,HR-SHO-HA-200,Hibiscus Amla Summer Hair Oil - 200 ml,14,4.5,4.5,202.92
+Summer Hair Oil,HR-SHO-HA-010,Hibiscus Amla Summer Hair Oil - 10 ml Sample,8,2.5,2.5,13
+Summer Hair Oil,HR-SHO-HA-020,Hibiscus Amla Summer Hair Oil - Brand starter 20ml,9,2.5,2.5,23
+Summer Hair Oil,HR-SHO-MR-100,Men's Revital Summer Hair Oil - 100 ml,14,3.5,3.5,113.2
+Summer Hair Oil,HR-SHO-MR-200,Men's Revital Summer Hair Oil - 200 ml,14,4.5,4.5,203.67
+Summer Hair Oil,HR-SHO-NB-100,Neem Bhringraj Summer Hair Oil - 100 ml,14,3.5,3.5,113.61
+Summer Hair Oil,HR-SHO-NB-200,Neem Bhringraj Summer Hair Oil - 200 ml,14,4.5,4.5,206.12
+Summer Hair Oil,HR-SHO-OA-100,Olive Almond Summer Hair Oil - 100 ml,14,3.5,3.5,112
+Summer Hair Oil,HR-SHO-OA-200,Olive Almond Summer Hair Oil - 200 ml,14,4.5,4.5,201.92
+Summer Hair Oil,HR-SHO-SM-100,Soybean Methi Summer Hair Oil - 100 ml,14,3.5,3.5,113.96
+Summer Hair Oil,HR-SHO-SM-200,Soybean Methi Summer Hair Oil - 200 ml,14,4.5,4.5,206.24
+Summer Hair Oil,HR-SHO-TL-100,Crushed Tri-Leaf Summer Hair Oil - 100 ml,14,3.5,3.5,112
+Summer Hair Oil,HR-SHO-TL-200,Crushed Tri-Leaf Summer Hair Oil - 200 ml,14,4.5,4.5,202.42
+Tikta,FC-FW-GPCR-100,Gentle Patola Tikta Cream Face Wash,16,3.5,3.5,113.1
+Tikta,FC-FW-GPGL-100,Gentle Patola Tikta Gel Face Wash,16,3.5,3.5,113.1
+Tikta,FC-FW-KMPA-100,Kali Mitti Tikta Face Wash,16,3.5,3.5,113
+Tikta,FC-FW-BNCR-100,Bitter Neem Tikta Cream Face Wash,16,3.5,3.5,113.1
+Tikta,FC-FW-BNGL-100,Bitter Neem Tikta Gel Face Wash,16,3.5,3.5,113.1
+Tikta,FC-FW-MVCR-100,Moringa Vit-C Tikta Cream Face Wash,16,3.5,3.5,113.1
+Tikta,FC-FW-MVGL-100,Moringa Vit-C Tikta Gel Face Wash,16,3.5,3.5,113.1
+Tikta,FC-FW-PBCR-100,Bitter Milk Tikta Cream Face Wash,16,3.5,3.5,113.1
+Tikta,FC-FW-RCCR-100,Roasted Chicory Tikta Cream Face Wash,16,3.5,3.5,113.1
+Tikta,FC-FW-RCGL-100,Roasted Chicory Tikta Gel Face Wash,16,3.5,3.5,113.1
+Tikta,FC-FW-BUPA-100,Ubtan Tikta Face Wash - 100g,16,3.5,3.5,113.1
+Tikta,FK-FW-BUPA-150,Ubtan Tikta Face Wash - 150gm (Flipkart),16,3.5,3.5,163
+Tikta,FC-FW-BUPA-007,Ubtan Tikta Face Wash - 7g Sample,9.5,1.5,1.5,8
+Tikta,FC-FW-BUPA-015,Ubtan Tikta Face Wash - 15gm SAMPLE (Offline),10,1.5,1.5,17
+Tikta,FC-FW-BUPA-020,Ubtan Tikta Face Wash - Brand Starter 20g SAMPLE,11,1.5,1.5,23
+Tikta,RL-FC-FW-BUPA-050,Ubtan Tikta Face Wash - 50g (Offline),14,3.5,3.56,53
+Tikta,RL-FC-FW-BUPA-100,Ubtan Tikta Face Wash - 100g (Offline),16,3.5,3.5,113
+Tikta,RL-FC-FW-BUPA-090,Ubtan Tikta Face Wash - 90g (Offline),16,3.5,3.5,100
+Tikta,FC-FW-MDPA-100,Masoor Tikta Face Wash,16,3.5,3.5,113.1
+Tikta,RL-FC-FW-MDPA-100,Masoor Dal Face Wash - 100gm (Offline),16,3.5,3.5,110
+Tikta,RL-FC-FW-MDPA-090,Masoor Dal Face Wash - 90gm (Offline),16,3.5,3.5,100
+Tikta,RL-FC-FW-MDPA-050,Masoor Dal Face Wash-50gm (Offline),14,3.5,3.56,60
+Tikta,RL-FC-FW-MDPA-007,Masoor Dal Face Wash- 7g Sample,9.5,1.5,1.5,9
+Ubtan,FC-DU-DR-040,Delicate Rose Ubtan - Single Pack,16,7.5,7.5,43.75
+Ubtan,FC-DU-LB-040,Lemon Burst Ubtan - Single Pack,16,7.5,7.5,43.75
+Ubtan,FC-DU-LC-040,Lavender Charm Ubtan - Single Pack,16,7.5,7.5,43.75
+Ubtan,FC-DU-SO-040,Sweet Orange Ubtan - Single Pack,16,7.5,7.5,43.75
+UnderArm Ubtan,BC-UU-AC-040,Aloe Crush UnderArm,16,7.5,7.5,43.75
+UnderArm Ubtan,BC-UU-LD-040,Lemon Drop UnderArm Ubtan,16,7.5,7.5,43.75
+UnderArm Ubtan,BC-UU-RP-040,Raw Potato UnderArm Ubtan,16,7.5,7.5,43.75
+UnderArm Ubtan,BC-UU-WY-040,White Yogurt UnderArm,16,7.5,7.5,43.75
+Summer Baby Maahu,BA-SMA-BN-100,Summer Baby Maahu - 100 ml,9.5,4,4,107.99
+Summer Baby Maahu,BA-SMA-BN-200,Summer Baby Maahu - 200 ml,12,5.5,5.5,210.83
+Winter Baby Maahu,BA-WMA-BS-100,Winter Baby Maahu - 100 ml,9.5,4,4,107.99
+Winter Baby Maahu,BA-WMA-BS-200,Winter Baby Maahu - 200 ml,12,5.5,5.5,210.83
+Winter Baby Scalp Oil,BA-WHO-BM-110,Winter Baby Scalp Oil - 110 ml,12,4,4,119.56
+Summer Baby Scalp Oil,BA-SHO-BM-110,Summer Baby Scalp Oil - 110 ml,12,4,4,119.56
+Tummy Roll-On,BA-TRO-HS-040,Hingu Saunf Tummy Roll-On,10,3.5,3.5,50
+Winter Hair Oil,HR-HO-CS-100,Curry Sesame Winter Hair Oil - 100 ml,14,3.5,3.5,113.23
+Winter Hair Oil,HR-HO-HA-100,Hibiscus Amla Winter Hair Oil - 100 ml,14,3.5,3.5,112.7
+Winter Hair Oil,HR-HO-HA-010,Hibiscus Amla Winter Hair Oil - 10 ml Sample,8,2.5,2.5,12
+Winter Hair Oil,HR-WHO-HA-020,Hibiscus Amla Winter Hair Oil - 20 ml Sample,9,2.5,2.5,23
+Winter Hair Oil,HR-HO-MR-100,Men's Revital Winter Hair Oil - 100 ml,14,3.5,3.5,113.2
+Winter Hair Oil,HR-HO-NB-100,Neem Bhringraj Winter Hair Oil - 100 ml,14,3.5,3.5,113.61
+Winter Hair Oil,HR-HO-OA-100,Olive Almond Winter Hair Oil - 100 ml,14,3.5,3.5,112
+Winter Hair Oil,HR-HO-SM-100,Soybean Methi Winter Hair Oil - 100 ml,14,3.5,3.5,113.96
+Winter Hair Oil,HR-HO-TL-100,Crushed Tri-Leaf Winter Hair Oil - 100 ml,14,3.5,3.5,111.93
+Baby Ubtan,BA-BU-CMA-080,Charoli Milk Almond Baby Ubtan - (Single Pack),16.5,8.6,8.6,84.75
+Baby Ubtan,BA-BU-MN-080,Milk & Nut Baby Ubtan - (Single Pack),16.5,8.6,8.6,84.75
+Baby Ubtan,BA-BU-GG-080,Grain & Gram Baby Ubtan - (Single Pack),16.5,8.6,8.6,84.75
+Gulaal,SL-GR-GP-050,Gulaab Gulaal - Single Pack,13,9,3,55
+Gulaal,SL-GR-MC-050,Marigold Gulaal - Single Pack,13,9,3,55
+Gulaal,SL-GR-NM-050,Neem Gulaal - Single Pack,13,9,3,55
+Gulaal,SL-GR-JJ-050,Jamuni Gulaal - Single Pack,13,9,3,55
+Box,NH-PMGB-SB0004,Gift Box - S1 (22*10*5.2cm),22,10,5.2,50
+Box,NH-PMGB-SB0003,Gift Box - S2 (25*17*5.2cm),25,17.5,5.2,50
+Box,NH-PMGB-SB0001,Gift Box - S3 (27*17*8cm),27,17,6.5,50
+Box,NH-PMGB-SB0002,Gift Box - S4 (37*24*6.5cm),37,24,6.5,50
+Box,NH-PMBX-SCB047,Starter Kit Corrugate Box 28x38.5x6.5 cm,28,38.5,6.5,50
+Box,NH-PMBX-SCB048,Starter Kit Corrugate Box 23x29x6.5 cm,23,29,6.5,50
+Box,NH-PMBX-SKR050,Starter Kit Rigid Kappa Box Small (25.5x22x6.5),25.5,22,6.5,50
+All Season Hair Oil,RL-HR-AHO-HA-100,Hibiscus Amla All Season Hair Oil - 100ml (Offline),14,3.5,3.5,110
+All Season Hair Oil,RL-HR-HAWT-02,Hibiscus Amla All Season Hair Oil + Bounce Comb (Combo),14,3.5,3.5,110
+All season Hair Oil,HR-AHO-HA-010,Hibiscus Amla All Season Hair Oil - 10ml SAMPLE,14,3.5,3.5,110
+All season Hair Oil,RL-HR-AHO-HA-050,Hibiscus Amla All Season Hair Oil - 50ml (Offline),9,3,3,60
+All season Hair Oil,RL-HR-CB-HAOS-02,Hibiscus Amla AHO 100ml + Free gift (trileaf shampoo 15ml),14,3.5,3.5,110
+All season Hair Oil,HR-AHO-HA-100,Hibiscus Amla All Season Hair Oil - 100ml,14,3.5,3.5,110
+All season Hair Oil,HR-AHO-HA-200,Hibiscus Amla All Season Hair Oil - 200ml,14,4.5,4.5,210
+All season Hair Oil,FK-AHO-HA-150,Hibiscus Amla All Season Hair Oil - 150ml (Flipkart),16,4,4,160
+All season Hair Oil,HR-AHO-TL-100,Tri-leaf Rosemary All Season Hair Oil - 100ml,14,3.5,3.5,110
+All season Hair Oil,HR-AHO-TL-200,Tri-leaf Rosemary All Season Hair Oil - 200ml,14,4.5,4.5,210
+All season Hair Oil,FK-AHO-TR-150,Tri-leaf Rosemary All Season Hair Oil - 150ml (Flipkart),16,4,4,160
+All season Hair Oil,HR-AHO-OA-100,Olive Almond Vit-E All Season Hair Oil - 100ml,14,3.5,3.5,110
+All season Hair Oil,HR-AHO-OA-200,Olive Almond Vit-E All Season Hair Oil - 200ml,14,4.5,4.5,210
+All season Hair Oil,HR-AHO-CC-050,Castor Coconut All Season Hair Oil - 50ml,9,3,3,60
+All season Hair Oil,HR-AHO-CC-100,Castor Coconut All Season Hair Oil - 100ml,14,3.5,3.5,110
+All season Hair Oil,HR-AHO-CC-200,Castor Coconut All Season Hair Oil - 200ml,14,4.5,4.5,210
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
